@@ -38,7 +38,8 @@ useSeo({
   <AppContainer>
     <article class="project-page">
 
-      <NuxtImg :src="currentProject.image" :alt="`${currentProject.title} hero screenshot`" class="project-page__hero"
+      <NuxtImg
+:src="currentProject.image" :alt="`${currentProject.title} hero screenshot`" class="project-page__hero"
         preload width="1200" height="675" sizes="xs:100vw sm:100vw md:100vw lg:1200px" />
 
       <NuxtLink to="/#projects" class="project-page__back">
@@ -104,7 +105,8 @@ useSeo({
         <h2>Screenshots</h2>
 
         <div class="project-page__gallery">
-          <NuxtImg v-for="screenshot in currentProject.screenshots" :key="screenshot" :src="screenshot"
+          <NuxtImg
+v-for="screenshot in currentProject.screenshots" :key="screenshot" :src="screenshot"
             :alt="`${currentProject.title} screenshot`" loading="lazy" />
         </div>
       </section>
@@ -115,7 +117,8 @@ useSeo({
         </h2>
         <NuxtLink v-if="previousProject" :to="`/projects/${previousProject.slug}`" class="project-page__nav-card">
 
-          <NuxtImg :src="previousProject.image" :alt="previousProject.title" class="project-page__nav-image"
+          <NuxtImg
+:src="previousProject.image" :alt="previousProject.title" class="project-page__nav-image"
             loading="lazy" />
           <span class="project-page__nav-label">
             Previous Project
@@ -126,7 +129,8 @@ useSeo({
           </span>
         </NuxtLink>
 
-        <NuxtLink v-if="nextProject" :to="`/projects/${nextProject.slug}`"
+        <NuxtLink
+v-if="nextProject" :to="`/projects/${nextProject.slug}`"
           class="project-page__nav-card project-page__nav-card--next">
 
           <NuxtImg :src="nextProject.image" :alt="nextProject.title" class="project-page__nav-image" loading="lazy" />

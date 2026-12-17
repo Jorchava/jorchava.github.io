@@ -1,0 +1,9 @@
+export const ROOM_WIDTH = 800
+export const ROOM_HEIGHT = 600
+export const PLAYER_SPEED = 200
+export const PLAYER_RADIUS = 16
+export const INTERACTION_RADIUS = 40
+export const TABLE_X = 400
+export const TABLE_Y = 200
+export const TABLE_WIDTH = 80
+export const TABLE_HEIGHT = 60

@@ -81,7 +81,8 @@ onBeforeUnmount(() => {
         </NuxtLink>
 
         <nav class="app-header__desktop-nav" aria-label="Primary navigation">
-          <a v-for="item in navigationItems" :key="item.href" :href="item.href" :class="[
+          <a
+v-for="item in navigationItems" :key="item.href" :href="item.href" :class="[
             'app-header__link',
             {
               'app-header__link--active':
@@ -93,7 +94,8 @@ onBeforeUnmount(() => {
           <ThemeToggle />
         </nav>
 
-        <button ref="menuToggleRef" class="app-header__toggle" type="button" :aria-expanded="isMenuOpen"
+        <button
+ref="menuToggleRef" class="app-header__toggle" type="button" :aria-expanded="isMenuOpen"
           aria-controls="mobile-navigation" :aria-label="`${isMenuOpen ? 'Close' : 'Open'} navigation menu`"
           aria-haspopup="menu" @click="toggleMenu">
           <span />
@@ -101,9 +103,11 @@ onBeforeUnmount(() => {
         </button>
         <Transition name="menu">
           <div v-if="isMenuOpen" class="mobile-menu flex" @click="closeMenu">
-            <nav id="mobile-navigation" ref="mobileMenuRef" class="mobile-menu__nav flex"
+            <nav
+id="mobile-navigation" ref="mobileMenuRef" class="mobile-menu__nav flex"
               aria-label="Primary navigation" :aria-hidden="!isMenuOpen" @click.stop>
-              <a v-for="item in navigationItems" :key="item.href" :href="item.href" :class="[
+              <a
+v-for="item in navigationItems" :key="item.href" :href="item.href" :class="[
                 'mobile-menu__link',
                 {
                   'mobile-menu__link--active':

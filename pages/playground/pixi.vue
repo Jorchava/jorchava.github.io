@@ -1,5 +1,20 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+useSeo()
+</script>
+
 <template>
-  <div />
+  <main class="pixi-page">
+    <ContactWorld />
+  </main>
 </template>
-<style scoped></style>
+
+<style scoped lang="scss">
+.pixi-page {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f0f1a;
+}
+</style>

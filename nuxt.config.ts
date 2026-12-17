@@ -21,6 +21,9 @@ export default defineNuxtConfig({
   },
 
   vite: {
+    optimizeDeps: {
+      include: ['pixi.js'],
+    },
     css: {
       preprocessorOptions: {
         scss: {

@@ -179,3 +179,28 @@ vite.config.ts.timestamp-*
 
 # OS
 Thumbs.db
+
+# harness (added by install-harness)
+harness.config.json
+.opencode/
+!sessions/.gitkeep
+scripts/harness/
+.agents/
+docs/tooling-impact.md
+docs/interrupt-policy.md
+docs/judge-model-log.md
+docs/inventory.lock.json
+opencode.json.template
+harness.config.template.json
+AGENTS.v2.md
+SKILLS.v2.md
+docs/machine-setup.md
+docs/judge-rubric.md
+docs/orchestration.md
+docs/runbook.md
+docs/jira-adapter.md
+docs/security-hardening.md
+docs/modules/
+docs/templates/
+_harness-v2/
+_harness-backup-*/

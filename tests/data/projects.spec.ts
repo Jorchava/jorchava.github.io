@@ -1,3 +1,5 @@
+import { existsSync } from 'node:fs'
+import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { projects } from '~/data/projects/projects'
 
@@ -37,9 +39,13 @@ describe('Projects data', () => {
         ).toBe(slugs.length)
     })
 
-    it('all projects have screenshots', () => {
-        projects.forEach(project => {
-            expect(project.screenshots.length).toBeGreaterThan(0)
+    it('every listed image and screenshot exists under public', () => {
+        projects.forEach((project) => {
+            const paths = [project.image, ...project.screenshots]
+            paths.forEach((path) => {
+                const filePath = resolve(process.cwd(), 'public', path.replace(/^\//, ''))
+                expect(existsSync(filePath), `${project.slug}: ${path}`).toBe(true)
+            })
         })
     })
 

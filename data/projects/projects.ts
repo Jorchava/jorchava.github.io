@@ -52,10 +52,7 @@ export const projects: Project[] = [
       'Lightweight architecture'
     ],
 
-    screenshots: [
-      '/images/projects/contrast-1.webp',
-      '/images/projects/contrast-2.webp'
-    ],
+    screenshots: [],
   },
 
   {
@@ -90,10 +87,7 @@ export const projects: Project[] = [
       'Theme toggle with FOUC handling'
     ],
 
-    screenshots: [
-      '/images/projects/portfolio-1.webp',
-      '/images/projects/portfolio-2.webp',
-    ],
+    screenshots: [],
   },
   {
     slug: 'nes-palette-copier',
@@ -128,9 +122,6 @@ export const projects: Project[] = [
       'Accessible table structure',
     ],
 
-    screenshots: [
-      '/images/projects/nes-palette-1.webp',
-      '/images/projects/nes-palette-2.webp',
-    ],
+    screenshots: [],
   },
 ]

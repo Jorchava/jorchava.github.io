@@ -1,4 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import { SITE_URL } from './constants/seo'
+
 export default defineNuxtConfig({
   devtools: { enabled: true },
 
@@ -37,6 +39,6 @@ export default defineNuxtConfig({
     },
   },
   site: {
-    url: 'https://jorchava.github.io',
+    url: SITE_URL,
   },
 })

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { seoConfig } from '~/constants/seo'
+import { SITE_URL, seoConfig } from '~/constants/seo'
 import { useRevealAnimation } from '~/composables/useRevealAnimation'
 
 useHead({
@@ -40,12 +40,12 @@ useHead({
 
     {
       property: 'og:url',
-      content: seoConfig.url,
+      content: SITE_URL,
     },
 
     {
       property: 'og:image',
-      content: `${seoConfig.url}${seoConfig.image}`,
+      content: `${SITE_URL}${seoConfig.image}`,
     },
 
     {
@@ -65,7 +65,7 @@ useHead({
 
     {
       name: 'twitter:image',
-      content: `${seoConfig.url}${seoConfig.image}`,
+      content: `${SITE_URL}${seoConfig.image}`,
     },
 
     {
@@ -111,7 +111,7 @@ useHead({
         '@context': 'https://schema.org',
         '@type': 'Person',
         name: 'Jorge Chavarria',
-        url: 'https://jorchava.github.io',
+        url: SITE_URL,
         jobTitle: 'Frontend Developer',
         sameAs: [
           'https://github.com/Jorchava',
@@ -125,14 +125,14 @@ useHead({
         '@context': 'https://schema.org',
         '@type': 'WebSite',
         name: 'Jorchava Portfolio',
-        url: 'https://jorchava.github.io',
+        url: SITE_URL,
       }),
     },
   ],
   link: [
     {
       rel: 'canonical',
-      href: seoConfig.url,
+      href: SITE_URL,
     },
     {
       rel: 'icon',

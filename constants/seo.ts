@@ -1,10 +1,10 @@
+export const SITE_URL = 'https://jorchava.github.io'
+
 export const seoConfig = {
   title: 'JORCHAVA — Frontend & Web Game Developer',
 
   description:
     'Frontend engineer focused on interactive experiences, scalable UI architecture, game-inspired web systems, and modern web development.',
-
-  url: 'https://jorchava.github.io',
 
   image: '/images/seo/preview.png',
 
